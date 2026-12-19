@@ -1,4 +1,4 @@
-# Elliott Hybrid Scanner — 2026-12-19 05:27 UTC
+# Elliott Hybrid Scanner — 2026-12-19 14:19 UTC
 
 > Informe generado automáticamente. **No es asesoramiento financiero y el
 > sistema no ejecuta órdenes**: las señales están pensadas para validarse
@@ -19,17 +19,17 @@ La mejor estructura alcista vigente de cada par, re-evaluada al precio actual. N
 | par | hipótesis | score | factores activos | zona de compra | stop |
 |---|---|---|---|---|---|
 | DOT/USDT | `impulse` | 0.314 | fibonacci, volume_profile | 0.5514–0.5747 | 0.5190 |
-| AVAX/USDT | `corrective_abc` | 0.311 | fibonacci, volume_profile | 5.7664–5.9605 | 5.4170 |
+| TRX/USDT | `impulse` | 0.262 | volume_profile | 0.2808–0.2831 | 0.2778 |
 | PEPE/USDT | `corrective_abc` | 0.255 | volume_profile, higher_timeframe_trend | 0.0000–0.0000 | 0.0000 |
 | ETH/USDT | `corrective_abc` | 0.244 | volume_profile | 1,424.59–1,477.68 | 1,304.55 |
+| AVAX/USDT | `corrective_abc` | 0.154 | volume_profile | 5.7761–5.9508 | 5.4170 |
 | BTC/USDT | `corrective_abc` | 0.150 | volume_profile | 46,995.82–48,639.43 | 42,507.00 |
 | SOL/USDT | `corrective_abc` | 0.150 | volume_profile | 58.3729–60.2979 | 52.9700 |
 | DOGE/USDT | `impulse` | 0.150 | volume_profile | 0.0471–0.0486 | 0.0426 |
 | SUI/USDT | `corrective_abc` | 0.150 | volume_profile | 0.5655–0.5859 | 0.5129 |
-| ADA/USDT | `impulse` | 0.104 | volume_profile | 0.1249–0.1290 | 0.1164 |
+| ADA/USDT | `corrective_abc` | 0.130 | — | 0.1343–0.1385 | 0.1104 |
 | XRP/USDT | `impulse` | 0.089 | — | 0.7775–0.8002 | 0.7152 |
-| TRX/USDT | `corrective_abc` | 0.065 | — | 0.3007–0.3033 | 0.2850 |
-| LINK/USDT | `impulse` | 0.055 | — | 8.9965–9.2829 | 8.4630 |
+| LINK/USDT | `impulse` | 0.055 | — | 9.0069–9.2725 | 8.4630 |
 | BNB/USDT | `corrective_abc` | 0.000 | — | 442.56–454.79 | 416.11 |
 
 ---
