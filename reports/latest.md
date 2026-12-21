@@ -1,4 +1,4 @@
-# Elliott Hybrid Scanner — 2026-12-21 05:54 UTC
+# Elliott Hybrid Scanner — 2026-12-21 17:59 UTC
 
 > Informe generado automáticamente. **No es asesoramiento financiero y el
 > sistema no ejecuta órdenes**: las señales están pensadas para validarse
@@ -18,19 +18,19 @@ La mejor estructura alcista vigente de cada par, re-evaluada al precio actual. N
 
 | par | hipótesis | score | factores activos | zona de compra | stop |
 |---|---|---|---|---|---|
-| DOGE/USDT | `impulse` | 0.318 | fibonacci, volume_profile | 0.0470–0.0487 | 0.0426 |
-| ETH/USDT | `corrective_abc` | 0.293 | volume_profile | 1,462.77–1,519.19 | 1,304.55 |
-| TRX/USDT | `impulse` | 0.262 | volume_profile | 0.2808–0.2831 | 0.2778 |
+| DOGE/USDT | `impulse` | 0.391 | fibonacci, volume_profile | 0.0470–0.0486 | 0.0426 |
+| AVAX/USDT | `corrective_abc` | 0.385 | fibonacci, volume_profile | 5.6865–5.8496 | 5.4170 |
+| DOT/USDT | `impulse` | 0.333 | fibonacci, volume_profile | 0.5438–0.5634 | 0.5190 |
+| SOL/USDT | `corrective_abc` | 0.331 | fibonacci | 56.8443–58.7480 | 54.6600 |
+| ETH/USDT | `corrective_abc` | 0.330 | fibonacci, volume_profile | 1,463.80–1,518.16 | 1,304.55 |
+| ADA/USDT | `impulse` | 0.283 | fibonacci, volume_profile | 0.1250–0.1290 | 0.1164 |
 | PEPE/USDT | `corrective_abc` | 0.262 | volume_profile, higher_timeframe_trend | 0.0000–0.0000 | 0.0000 |
-| ADA/USDT | `impulse` | 0.249 | volume_profile | 0.1278–0.1319 | 0.1164 |
-| SUI/USDT | `corrective_abc` | 0.239 | volume_profile | 0.5650–0.5864 | 0.5129 |
-| AVAX/USDT | `corrective_abc` | 0.226 | volume_profile | 5.7807–5.9462 | 5.4170 |
-| BTC/USDT | `corrective_abc` | 0.150 | volume_profile | 47,123.68–48,511.56 | 42,507.00 |
-| DOT/USDT | `impulse` | 0.150 | volume_profile | 0.5532–0.5728 | 0.5190 |
-| XRP/USDT | `impulse` | 0.089 | — | 0.7776–0.8001 | 0.7152 |
-| BNB/USDT | `corrective_abc` | 0.087 | — | 443.05–454.29 | 416.11 |
-| SOL/USDT | `corrective_abc` | 0.085 | — | 56.6884–58.9038 | 54.6600 |
-| LINK/USDT | `impulse` | 0.059 | — | 9.0165–9.2629 | 8.4630 |
+| TRX/USDT | `impulse` | 0.235 | volume_profile | 0.2797–0.2824 | 0.2778 |
+| SUI/USDT | `corrective_abc` | 0.185 | volume_profile | 0.5655–0.5859 | 0.5129 |
+| BTC/USDT | `corrective_abc` | 0.150 | volume_profile | 47,138.87–48,496.38 | 42,507.00 |
+| XRP/USDT | `impulse` | 0.089 | — | 0.7780–0.7997 | 0.7152 |
+| BNB/USDT | `impulse_1_2_3` | 0.076 | — | 589.87–600.69 | 568.30 |
+| LINK/USDT | `impulse` | 0.059 | — | 9.0192–9.2602 | 8.4630 |
 
 ---
 *Backtest de referencia: esperanza +0,58%/op en desarrollo (p=0,035 contra azar) y +0,66%/op en holdout con solo 20 operaciones — prometedor, no probado. Ver README.*
