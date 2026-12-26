@@ -1,4 +1,4 @@
-# Elliott Hybrid Scanner — 2026-12-26 20:11 UTC
+# Elliott Hybrid Scanner — 2026-12-26 23:45 UTC
 
 > Informe generado automáticamente. **No es asesoramiento financiero y el
 > sistema no ejecuta órdenes**: las señales están pensadas para validarse
