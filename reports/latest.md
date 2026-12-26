@@ -1,4 +1,4 @@
-# Elliott Hybrid Scanner — 2026-12-26 14:58 UTC
+# Elliott Hybrid Scanner — 2026-12-26 20:11 UTC
 
 > Informe generado automáticamente. **No es asesoramiento financiero y el
 > sistema no ejecuta órdenes**: las señales están pensadas para validarse
@@ -18,18 +18,18 @@ La mejor estructura alcista vigente de cada par, re-evaluada al precio actual. N
 
 | par | hipótesis | score | factores activos | zona de compra | stop |
 |---|---|---|---|---|---|
-| DOGE/USDT | `impulse` | 0.407 | fibonacci, volume_profile | 0.0485–0.0500 | 0.0426 |
-| ADA/USDT | `impulse` | 0.348 | fibonacci, volume_profile | 0.1246–0.1294 | 0.1164 |
-| SUI/USDT | `corrective_abc` | 0.311 | fibonacci, volume_profile | 0.5659–0.5854 | 0.5129 |
-| LINK/USDT | `corrective_abc` | 0.260 | — | 7.7378–7.9729 | 7.4790 |
-| XRP/USDT | `impulse` | 0.245 | — | 0.7972–0.8206 | 0.7152 |
-| ETH/USDT | `corrective_abc` | 0.201 | volume_profile | 1,466.20–1,515.76 | 1,304.55 |
-| TRX/USDT | `impulse` | 0.193 | volume_profile | 0.2811–0.2829 | 0.2778 |
-| AVAX/USDT | `impulse_1_2_3` | 0.160 | volume_profile | 6.5601–6.7268 | 6.2180 |
-| DOT/USDT | `impulse` | 0.150 | volume_profile | 0.5431–0.5642 | 0.5190 |
-| BTC/USDT | `corrective_abc` | 0.146 | — | 48,108.39–49,588.70 | 46,132.61 |
-| SOL/USDT | `corrective_abc` | 0.089 | — | 56.8730–58.7193 | 54.6600 |
-| BNB/USDT | `impulse_1_2_3` | 0.000 | — | 501.54–512.51 | 468.80 |
+| DOGE/USDT | `impulse` | 0.399 | fibonacci, volume_profile | 0.0485–0.0500 | 0.0426 |
+| LINK/USDT | `corrective_abc` | 0.350 | fibonacci | 7.7469–7.9638 | 7.4790 |
+| SUI/USDT | `corrective_abc` | 0.326 | fibonacci, volume_profile | 0.5666–0.5848 | 0.5129 |
+| XRP/USDT | `impulse` | 0.316 | fibonacci | 0.7981–0.8197 | 0.7152 |
+| BTC/USDT | `corrective_abc` | 0.309 | fibonacci, volume_profile | 48,591.77–49,930.80 | 42,507.00 |
+| ADA/USDT | `impulse` | 0.278 | fibonacci, volume_profile | 0.1248–0.1292 | 0.1164 |
+| ETH/USDT | `corrective_abc` | 0.201 | volume_profile | 1,468.03–1,513.93 | 1,304.55 |
+| TRX/USDT | `impulse` | 0.193 | volume_profile | 0.2811–0.2828 | 0.2778 |
+| AVAX/USDT | `impulse_1_2_3` | 0.160 | volume_profile | 6.5650–6.7220 | 6.2180 |
+| DOT/USDT | `impulse` | 0.150 | volume_profile | 0.5438–0.5634 | 0.5190 |
+| SOL/USDT | `corrective_abc` | 0.089 | — | 56.9477–58.6445 | 54.6600 |
+| BNB/USDT | `impulse_1_2_3` | 0.000 | — | 502.00–512.05 | 468.80 |
 
 ---
 *Backtest de referencia: esperanza +0,58%/op en desarrollo (p=0,035 contra azar) y +0,66%/op en holdout con solo 20 operaciones — prometedor, no probado. Ver README.*
