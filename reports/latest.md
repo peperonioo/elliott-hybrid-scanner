@@ -1,4 +1,4 @@
-# Elliott Hybrid Scanner — 2027-01-01 22:20 UTC
+# Elliott Hybrid Scanner — 2027-01-02 06:45 UTC
 
 > Informe generado automáticamente. **No es asesoramiento financiero y el
 > sistema no ejecuta órdenes**: las señales están pensadas para validarse
@@ -18,19 +18,19 @@ La mejor estructura alcista vigente de cada par, re-evaluada al precio actual. N
 
 | par | hipótesis | score | factores activos | zona de compra | stop |
 |---|---|---|---|---|---|
-| PEPE/USDT | `corrective_abc` | 0.354 | fibonacci, higher_timeframe_trend | 0.0000–0.0000 | 0.0000 |
-| BTC/USDT | `corrective_abc` | 0.327 | fibonacci, volume_profile | 48,686.79–49,835.78 | 42,507.00 |
 | LINK/USDT | `corrective_abc` | 0.258 | fibonacci | 7.6701–7.9274 | 7.3000 |
-| TRX/USDT | `impulse_1_2_3` | 0.239 | fibonacci | 0.2863–0.2884 | 0.2831 |
 | SUI/USDT | `corrective_abc` | 0.233 | rsi_divergence | 0.5668–0.5874 | 0.5314 |
-| ETH/USDT | `corrective_abc` | 0.213 | volume_profile | 1,470.07–1,511.89 | 1,304.55 |
 | AVAX/USDT | `corrective_abc` | 0.205 | volume_profile | 5.7868–5.9532 | 5.4640 |
-| ADA/USDT | `impulse_1_2_3` | 0.150 | volume_profile | 0.1733–0.1777 | 0.1365 |
-| XRP/USDT | `impulse_1_2_3` | 0.070 | — | 0.8845–0.9017 | 0.8028 |
-| DOGE/USDT | `impulse_1_2_3` | 0.061 | — | 0.0556–0.0569 | 0.0512 |
-| SOL/USDT | `impulse_1_2_3` | 0.037 | — | 65.8034–67.4870 | 61.5800 |
-| BNB/USDT | `impulse_1_2_3` | 0.003 | — | 490.82–499.50 | 472.30 |
-| DOT/USDT | `corrective_abc` | 0.000 | — | 0.5460–0.5647 | 0.5090 |
+| BTC/USDT | `corrective_abc` | 0.199 | volume_profile | 47,163.47–48,471.77 | 42,507.00 |
+| ETH/USDT | `corrective_abc` | 0.187 | volume_profile | 1,467.92–1,514.04 | 1,304.55 |
+| ADA/USDT | `impulse_1_2_3` | 0.150 | volume_profile | 0.1731–0.1779 | 0.1365 |
+| XRP/USDT | `impulse_1_2_3` | 0.070 | — | 0.8836–0.9026 | 0.8028 |
+| DOGE/USDT | `impulse_1_2_3` | 0.061 | — | 0.0555–0.0570 | 0.0512 |
+| PEPE/USDT | `corrective_abc` | 0.041 | — | 0.0000–0.0000 | 0.0000 |
+| TRX/USDT | `impulse_1_2_3` | 0.037 | — | 0.2914–0.2937 | 0.2877 |
+| SOL/USDT | `impulse_1_2_3` | 0.037 | — | 65.7189–67.5715 | 61.5800 |
+| BNB/USDT | `impulse_1_2_3` | 0.003 | — | 490.09–500.23 | 472.30 |
+| DOT/USDT | `corrective_abc` | 0.000 | — | 0.5451–0.5656 | 0.5090 |
 
 ---
 *Backtest de referencia: esperanza +0,58%/op en desarrollo (p=0,035 contra azar) y +0,66%/op en holdout con solo 20 operaciones — prometedor, no probado. Ver README.*
